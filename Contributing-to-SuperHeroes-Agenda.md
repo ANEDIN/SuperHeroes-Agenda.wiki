@@ -38,26 +38,26 @@ A good bug report shouldn't leave others needing to chase you up for more inform
 
 Template Example :
 
-Short and descriptive example bug report summary (title)
+### Short and descriptive example bug report summary (title)
 
-### Environment
+### ### Environment
 
-The OS environment in which the issue occurs. Android's version and what device are you using: smartphone, tablet, android Tv. Make and model of the device
+### The OS environment in which the issue occurs. Android's version and what device are you using: smartphone, tablet, android Tv. Make and model of the device
 
-### Steps to Reproduce
-If suitable, include the steps required to reproduce the bug.
+### ### Steps to Reproduce
+### If suitable, include the steps required to reproduce the bug.
 
-1. This is the first step
-2. This is the second step
-3. Further steps, etc.
+### 1. This is the first step
+### 2. This is the second step
+### 3. Further steps, etc.
 
-Any other information you want to share that is relevant to the issue being reported. Especially, why do you consider this to be a bug? What do you expect to happen instead?
+### Any other information you want to share that is relevant to the issue being reported. Especially, why do you consider this to be a bug? What do you expect to happen instead?
 
-### Technical details:
+### ### Technical details:
 
-* SuperHeroes-Agenda Version: stable 0.X.X
-* Downloaded from: xxxxxxxx
-* OS: ANDROID 4.3
+### * SuperHeroes-Agenda Version: stable 0.X.X
+### * Downloaded from: xxxxxxxx
+### * OS: ANDROID 4.3
 
 Feature Requests
 Feature requests are welcome. Before you submit one be sure to have:
