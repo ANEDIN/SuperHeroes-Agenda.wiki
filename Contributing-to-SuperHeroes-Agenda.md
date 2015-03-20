@@ -1,16 +1,17 @@
-Contributing to SuperHeroes-Agenda
+# Contributing to SuperHeroes-Agenda
+
 So you're interested in giving us a hand? That's awesome! We've put together some brief guidelines that should help you get started quickly and easily.
 
 There are lots and lots of ways to get involved, this document covers:
 
 * raising issues
-* * bug reports
-* * feature requests
-* * change requests
-* working on Popcorn Time core
+   * bug reports
+   * feature requests
+   * change requests
 * submitting pull requests
 * translation
-Report a bug
+
+## Report a bug
 If you're about to raise an issue because think you've found a problem with SuperHeroes-Agenda, or you'd like to make a request for a new feature in the codebase, or any other reason… please read this first.
 
 The GitHub issue tracker is the preferred channel for bug reports, feature requests, change requests and submitting pull requests, but please respect the following restrictions:
@@ -68,45 +69,43 @@ Please provide as much detail and context as possible, this means explaining the
 Change Requests
 Change requests cover both architectural and functional changes to how SuperHeroes-Agenda works. If you have an idea for a new or different dependency, a refactor, or an improvement to a feature, etc - please be sure to:
 
-Use the GitLab search and check someone else didn't get there first
+Use the GiHub search and check someone else didn't get there first
 Take a moment to think about the best way to make a case for, and explain what you're thinking. Are you sure this shouldn't really be a bug report or a feature request? Is it really one idea or is it many? What's the context? What problem are you solving? Why is what you are suggesting better than what's already there? Does it fit with the Roadmap?
+
 Submitting Pull Requests
 Pull requests are awesome. If you're looking to raise a PR for something which doesn't have an open issue, please think carefully about raising an issue which your PR can close, especially if you're fixing a bug. This makes it more likely that there will be enough information available for your PR to be properly tested and merged. To make sure your PR is accepted as quickly as possible, you should be sure to have read all the guidelines on:
 
-code standards
-commit messages
-cleaning-up history
-not breaking the build
-Need Help?
+* [code standards](https://github.com/ANEDIN/SuperHeroes-Agenda/wiki/code-standards)
+* [commit messages](https://github.com/ANEDIN/SuperHeroes-Agenda/git-workflow#commit-messages)
 
-If you're not completely clear on how to submit / update / do Pull Requests, please check out our in depth Git Workflow guide for Popcorn Time.
+
+If you're not completely clear on how to submit / update / do Pull Requests, please don't touch anything.
 
 Translation
-For translations please go to: Transifex
+For translations please contact with Indira Lanza ( indiralanza in github)
 
-Working on Popcorn Time Core
+## Working on SuperHeroes-Agenda
+
 Pre-requisites:
 
-Node 0.10.x
-Installation / Setup Instructions
-Check you have the pre-requisites listed above!
-Clone the git repo
-cd into the project folder
-Run npm install -g grunt-cli bower - to make it possible to run grunt commands
-complete documentation.
+Java version: 1.7.0_76
 
-Updating with the latest changes
-Pulling down the latest changes from master will often require more than just a pull, you may also need to do one or more of the following:
+Eclipse ADT Bundle :adt-bundle-linux-x86_64-20140702 ( currently used version to develop)
 
-npm install - fetch any new dependencies
-grunt stylus - rebuild the css files
-Key Branches & Tags
-0.4.0 is the bleeding edge development branch. All work on the next release is here.
+## Installation / Setup Instructions
+
+1. Download the project from master repository.
+2. Uncompress the zip file into a folder inside eclipse's Workspace.
+3. In Eclipse, import the project.
+
+
+
+
 Contributor License Agreement
-By contributing your code to Popcorn Time you grant the Popcorn Time Foundation a non-exclusive, irrevocable, worldwide, royalty-free, sublicenseable, transferable license under all of Your relevant intellectual property rights (including copyright, patent, and any other rights), to use, copy, prepare derivative works of, distribute and publicly perform and display the Contributions on any licensing terms, including without limitation: (a) open source licenses like the MIT license; and (b) binary, proprietary, or commercial licenses. Except for the licenses granted herein, You reserve all right, title, and interest in and to the Contribution.
+By contributing your code to SuperHeroes Agenda you grant to ANEDIN SL a non-exclusive, irrevocable, worldwide, royalty-free, sublicenseable, transferable license under all of Your relevant intellectual property rights (including copyright, patent, and any other rights), to use, copy, prepare derivative works of, distribute and publicly perform and display the Contributions on any licensing terms, including without limitation: (a) open source licenses like the MIT license; and (b) binary, proprietary, or commercial licenses. Except for the licenses granted herein, You reserve all right, title, and interest in and to the Contribution.
 
 You confirm that you are able to grant us these rights. You represent that You are legally entitled to grant the above license. If Your employer has rights to intellectual property that You create, You represent that You have received permission to make the Contributions on behalf of that employer, or that Your employer has waived such rights for the Contributions.
 
 You represent that the Contributions are Your original works of authorship, and to Your knowledge, no other person claims, or has the right to claim, any right in any invention or patent related to the Contributions. You also represent that You are not legally obligated, whether by entering into an agreement or otherwise, in any way that conflicts with the terms of this license.
 
-The Popcorn Time Foundation acknowledges that, except as explicitly described in this Agreement, any Contribution which you provide is on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
+ANEDIN SL acknowledges that, except as explicitly described in this Agreement, any Contribution which you provide is on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
