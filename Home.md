@@ -1,5 +1,7 @@
 ## Bienvenido a SuperHeroes Agenda !!!!!
 
+![Captura de pantalla de SuperHeroes Agenda](http://ibin.co/1vVhpAPHIrix)
+
 Proyecto desarrollado en eclipse.
 
 Para su correcta ejecución se recomienda usar eclipse.
