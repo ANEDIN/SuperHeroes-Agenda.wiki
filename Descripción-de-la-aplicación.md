@@ -15,6 +15,8 @@ Nada más ejecutar la aplicación se mostrará la típica pantalla de login en q
 
 Para crear un usuario solo hace falta poner un usuario que no esté guardado y poner la contraseña, y dar al botón Entrar. A continuación si todo ha ido bien, aparecerá una notificación en la barra comunicando que el alta del usuario se ha producido de forma correcta. A partir de ese momento se podrá volver a acceder a la aplicación con el usuario y la contraseña dada de alta.
 
+![Pantalla de login](http://ibin.co/1vVhpAPHIrix)
+
 ##Pantalla principal y gestión de usuarios
 En la pantalla principal se muestra un listado con los contactos que existen actualmente en la base de datos con una foto, su nombre y su dirección. 
 
@@ -27,8 +29,10 @@ También se puede eliminar contactos que no se quieran utilizar más. En la pant
 ###Visualizar contacto
 También se pueden visualizar todos los datos correspondiente a un contacto: de nuevo en el menú contextual que aparece al presionar sobre el elemento que se desee hasta que aparezca el menú contextual, entonces se selecciona la opción Ver contacto y se podrán visualizar todos los datos del contacto. Para volver a la pantalla principal pulsar el botón Back.
 
+![Mostrar contacto](http://ibin.co/1vVj9u9JOhq4)
+
 ##Acerca De
-Se Puede ver un vídeo descriptivo e información de la aplicación entrando desde la pantalla principal, en el menú de la aplicación, opción Acerca de. Para volver a la pantalla principal pulsar el botón back.
+Se puede ver un vídeo descriptivo e información de la aplicación entrando desde la pantalla principal, en el menú de la aplicación, opción Acerca de. Para volver a la pantalla principal pulsar el botón back.
 
 ##Salir
 Para salir de la aplicación solo se tiene que hacer back desde la pantalla principal.
