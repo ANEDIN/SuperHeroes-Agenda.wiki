@@ -31,9 +31,7 @@ Use the GitHub issue search — check if the issue has already been reported.
 
 Check if the issue has been fixed — try to reproduce it using the latest master or look for closed issues.
 
-Include a screencast if relevant - Is your issue about a design or front end feature or bug? The most helpful thing in the world is if we can see what you're talking about. Use LICEcap to quickly and easily record a short screencast (24fps) and save it as an animated gif! 
-
-Use the Bug Report template below to start creating a bug report with the template automatically
+Use the Bug Report template below to start creating a bug report with the template automatically.
 A good bug report shouldn't leave others needing to chase you up for more information. Be sure to include the details of your environment.
 
 ##Template Example :
@@ -71,9 +69,7 @@ Read the Roadmap and Planned Features listing, use the search and check the feat
 Please provide as much detail and context as possible, this means explaining the use case and why it is likely to be common.
 
 ##Change Requests
-Change requests cover both architectural and functional changes to how SuperHeroes-Agenda works. If you have an idea for a new or different dependency, a refactor, or an improvement to a feature, etc - please be sure to:
-
-##Use the GiHub search and check someone else didn't get there first
+Change requests cover both architectural and functional changes to how SuperHeroes-Agenda works. If you have an idea for a new or different dependency, a refactor, or an improvement to a feature, etc - please be sure to: use the GitHub search and check someone else didn't get there first.
 Take a moment to think about the best way to make a case for, and explain what you're thinking. Are you sure this shouldn't really be a bug report or a feature request? Is it really one idea or is it many? What's the context? What problem are you solving? Why is what you are suggesting better than what's already there? Does it fit with the Roadmap?
 
 ##Submitting Pull Requests
@@ -85,16 +81,16 @@ Pull requests are awesome. If you're looking to raise a PR for something which d
 
 If you're not completely clear on how to submit / update / do Pull Requests, please don't touch anything.
 
-Translation
-For translations please contact with Indira Lanza ( indiralanza in github)
+## Translation
+For translations please contact with Indira Lanza (indiralanza in github)
 
 ## Working on SuperHeroes-Agenda
 
 Pre-requisites:
 
-Java version: 1.7.0_76
+* Java version: 1.7.0_76
 
-Eclipse ADT Bundle :adt-bundle-linux-x86_64-20140702 ( currently used version to develop)
+* Eclipse ADT Bundle: adt-bundle-linux-x86_64-20140702 (currently used version to develop)
 
 ## Installation / Setup Instructions
 
